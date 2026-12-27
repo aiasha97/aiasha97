@@ -6,11 +6,6 @@ I'm a software engineer who builds AI agents and the full-stack products around 
 
 Over the past six years I've shipped software for education, healthcare, and e-commerce.
 
-## What I've shipped
-
-- **Diagnostic test-strip analyzer.** Brings photo capture, image analysis, and PDF reports into one app, and tripled a client's throughput.
-- **School management platform.** Redesigned and A/B tested the landing page, which doubled demo requests.
-
 ## What I use
 
 | | |
