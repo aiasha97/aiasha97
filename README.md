@@ -4,18 +4,4 @@
 
 I'm a software engineer who builds AI agents and the full-stack products around them. I work end to end: understanding what users need, shaping the feature, building the interface, APIs, and data layer, then deploying and supporting it in production.
 
-Over the past six years I've shipped software for education, healthcare, and e-commerce.
-
-## What I use
-
-| | |
-|---|---|
-| **Product and frontend** | TypeScript, React, Next.js, Vue, Flutter |
-| **AI and agents** | OpenAI API, Pydantic AI, AWS Bedrock, PyTorch, OpenCV |
-| **Backend and data** | Python, FastAPI, Django, Node.js, PostgreSQL, MongoDB |
-| **Cloud** | AWS, Google Cloud, Azure, Docker |
-| **Coding agents** | Claude Code, Cursor |
-
-## Get in touch
-
-I'm always happy to talk about product engineering, AI agents, or open source. [LinkedIn](https://www.linkedin.com/in/ahmad-asha-bb9535144/) is the best place to reach me.
+Over the past 6 years I've shipped software for education, healthcare, hospitality & service, and e-commerce.
